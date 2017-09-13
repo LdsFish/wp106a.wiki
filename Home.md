@@ -10,7 +10,7 @@ markdown
 https://zh.wikipedia.org/wiki/Markdown  
 http://markdown.tw/
 
-什麼是electron.js：
+electron.js https://electron.atom.io/
 
 透過issues回應討論
 
