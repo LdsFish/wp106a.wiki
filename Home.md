@@ -6,13 +6,11 @@ visual studio code
 node.js  
 electron.js(可npm) https://electron.atom.io/
 
-markdown  
+markdown編輯  
 https://zh.wikipedia.org/wiki/Markdown  
 http://markdown.tw/
 
 透過issues回應討論
-
-markdown編輯
 
 援權 GPL MIT
 
