@@ -16,10 +16,6 @@ http://markdown.tw/
 
 markdown編輯
 
-習題1.
-
-https://github.com/cccnqu/wp106a/issues/6
-
 援權 GPL MIT
 
 Git Bash
