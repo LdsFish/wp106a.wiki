@@ -10,8 +10,6 @@ markdown編輯
 https://zh.wikipedia.org/wiki/Markdown  
 http://markdown.tw/
 
-透過issues回應討論
-
 援權 GPL MIT
 
 Git Bash
