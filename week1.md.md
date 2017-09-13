@@ -2,3 +2,4 @@
 
 git clone https://github.com/cccnqu/wp106a.git
 
+npm install -g electron
