@@ -2,4 +2,4 @@
 * [第 1 週](week1.md)
 * [第 2 週](week2.md)
 * [第 3 週](week3.md)
-* [測試](test.md)
+* [測試](test)
