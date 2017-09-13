@@ -1,3 +1,5 @@
+透過issues回應討論
+
 習題1. https://github.com/cccnqu/wp106a/issues/6
 
 git clone https://github.com/cccnqu/wp106a.git
