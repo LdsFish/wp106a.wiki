@@ -22,4 +22,4 @@ https://github.com/cccnqu/wp106a/issues/6
 
 援權 GPL MIT
 
-GIT
+Git Bash
