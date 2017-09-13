@@ -1,13 +1,13 @@
-fork老師的課程github 
+fork老師的課程github  
 https://github.com/cccnqu/wp106a
 
-前置需求環境工具
-visual studio code
-node.js
-electron.js
+前置需求環境工具  
+visual studio code  
+node.js  
+electron.js  
 
-markdown
-https://zh.wikipedia.org/wiki/Markdown
+markdown  
+https://zh.wikipedia.org/wiki/Markdown  
 http://markdown.tw/
 
 什麼是electron.js：
