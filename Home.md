@@ -1,7 +1,7 @@
 前置需求環境工具
-*visual studio code
-*node.js
-*electron.js
+visual studio code
+node.js
+electron.js
 
 markdown
 https://zh.wikipedia.org/wiki/Markdown
