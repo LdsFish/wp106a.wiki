@@ -1,2 +1,2 @@
-setTimeout()
+setTimeout()  
 https://www.w3schools.com/jsref/met_win_settimeout.asp
