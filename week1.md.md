@@ -7,3 +7,6 @@ git clone https://github.com/cccnqu/wp106a.git
 
 
 npm install -g electron
+
+$ git config --global user.name "John Doe"
+$ git config --global user.email johndoe@example.com
