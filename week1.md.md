@@ -8,5 +8,5 @@ git clone https://github.com/cccnqu/wp106a.git
 npm install -g electron
 
 github初使用需設定基本資訊  
-git config --global user.name "John Doe"  
-git config --global user.email johndoe@example.com
+git config --global user.name "LdsFish"  
+git config --global user.email "ldsfish0307@gmail.com"
