@@ -17,7 +17,7 @@ view>toggle>console
 
 ```
 
-在stackoverflow上測試程式
+在網頁測試程式
 ```
 r
 split
