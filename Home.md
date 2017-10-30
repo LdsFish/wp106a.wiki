@@ -10,7 +10,7 @@ markdown編輯
 https://zh.wikipedia.org/wiki/Markdown  
 http://markdown.tw/
 
-援權 GPL MIT
+援權 GPL(較嚴格、使用者也要open source) MIT(比較寬鬆)
 
 Git Bash
 
